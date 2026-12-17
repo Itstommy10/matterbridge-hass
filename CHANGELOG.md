@@ -26,6 +26,13 @@ If you like this project and find it useful, please consider giving it a star on
 
 ---
 
+## [1.7.3] - Dev branch
+
+### Added
+
+- [config]: Add `subscribeExportedEntitiesOnly` to receive from Home Assistant only the state changes of the exported entities, with the `subscribe_entities` command, and the config and registry updates instead of all the events. It reduces the network traffic on large installations and metered connections.
+- [homeAssistant]: Add `subscribeEntities()` to subscribe to the compressed state changes of a list of entities.
+
 ## [1.7.2] - 2026-12-25
 
 ### Breaking changes
